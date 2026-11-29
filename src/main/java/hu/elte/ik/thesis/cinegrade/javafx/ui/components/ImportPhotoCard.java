@@ -95,7 +95,6 @@ public class ImportPhotoCard extends GridCell<StageEntry> {
         setupOptionsMenu();
     }
 
-    // [AI-GENERATED METHOD]
     private void setupCellLayout() {
         // Keep CheckBox visual only; card click controls selection state
         selectCheckBox.setDisable(true);
@@ -132,7 +131,6 @@ public class ImportPhotoCard extends GridCell<StageEntry> {
         }
     }
 
-    // [AI-GENERATED METHOD]
     @Override
     protected void updateItem(StageEntry item, boolean empty) {
         super.updateItem(item, empty);
@@ -156,7 +154,6 @@ public class ImportPhotoCard extends GridCell<StageEntry> {
         setGraphic(cardRoot);
     }
 
-    // [AI-GENERATED METHOD]
     private void unbindCurrentEntry() {
         if (currentEntry == null) {
             return;
@@ -171,7 +168,6 @@ public class ImportPhotoCard extends GridCell<StageEntry> {
         currentEntry = null;
     }
 
-    // [AI-GENERATED METHOD]
     private void setupCard(StageEntry stageEntry) {
         fileSizeLabel.setText(FormatUtils.formatBytes(stageEntry.size));
         fileNameLabel.setText(stageEntry.getFile() != null ? stageEntry.getFile().getName() : "");
@@ -194,7 +190,6 @@ public class ImportPhotoCard extends GridCell<StageEntry> {
         applyThumbnail(stageEntry);
     }
 
-    // [AI-GENERATED METHOD]
     private void applyThumbnail(StageEntry stageEntry) {
         // Decoded once during staging on the cpu pool; here it is only displayed
         Image decoded = stageEntry.getDecodedThumbnail();

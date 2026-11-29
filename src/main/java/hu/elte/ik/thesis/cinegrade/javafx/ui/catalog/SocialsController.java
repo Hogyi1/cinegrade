@@ -126,7 +126,6 @@ public class SocialsController {
         });
     }
 
-    // [AI-GENERATED METHOD]
     /**
      * Opens a page of the site instead of the home page, e.g. {@code "/login"}. Call it on the controller that
      * {@code sceneManager.switchView(ViewType.SOCIALS)} returns; it replaces the home page load that just started.
@@ -135,7 +134,6 @@ public class SocialsController {
         webEngine.load(SOCIALS_URL + path);
     }
 
-    // [AI-GENERATED METHOD]
     // Runs on whatever thread cleared the session (often the IO pool), so the WebView work goes to the FX thread
     private void onSessionChanged(HttpCookie cookie) {
         if (cookie != null) {
@@ -157,7 +155,6 @@ public class SocialsController {
         return location != null && (location.equals(SOCIALS_URL) || location.startsWith(SOCIALS_URL + "/"));
     }
 
-    // [AI-GENERATED METHOD]
     // Not an equals(): WebView reports file:///C:/… while toExternalForm() gives file:/C:/…, so match the ending
     private boolean isOfflinePage(String location) {
         return location != null
@@ -165,7 +162,6 @@ public class SocialsController {
                 && location.endsWith(OFFLINE_PAGE);
     }
 
-    // [AI-GENERATED METHOD]
     // Only web addresses and mail links leave the app. Local pages (file:, jar:), about:blank and the empty
     // location of load(null) always stay in the WebView, so the offline page can never end up in the browser.
     private boolean isExternal(String location) {

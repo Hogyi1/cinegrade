@@ -1,4 +1,3 @@
-// [AI-GENERATED]
 package hu.elte.ik.thesis.cinegrade.infra.utils.format;
 
 import java.nio.file.Path;

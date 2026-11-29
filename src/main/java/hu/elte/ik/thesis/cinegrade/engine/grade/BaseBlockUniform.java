@@ -18,7 +18,7 @@ public class BaseBlockUniform extends UniformBuffer<EditState> {
 
     public static final String BLOCK_NAME = "BasicBlock";
     public static final int BINDING = 0;
-    // [AI-GENERATED] 48 bytes of basic params + 8 vec4 for the color mixer
+    // 48 bytes of basic params + 8 vec4 for the color mixer
     private static final int BYTE_BUFFER_SIZE = 48 + EditState.HSL_COLORS * 16;
 
     public BaseBlockUniform() {

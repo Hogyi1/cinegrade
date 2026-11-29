@@ -39,8 +39,6 @@ import org.apache.logging.log4j.Logger;
 import java.util.List;
 import java.util.Objects;
 
-// [AI-GENERATED]
-
 /**
  * Filmstrip of the development page: filter bar and the photo strip.
  * <p>

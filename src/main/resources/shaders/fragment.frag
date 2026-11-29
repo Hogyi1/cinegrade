@@ -204,7 +204,6 @@ vec4 applyTemperature(vec3 color, float temp, float tint) {
     return vec4(color, 1.0);
 }
 
-// [AI-GENERATED METHOD]
 // Tanner Helland: blackbody color of a Kelvin temperature, curve fitted, sRGB [0..1], valid 1000..40000 K
 // https://tannerhelland.com/2012/09/18/convert-temperature-rgb-algorithm-code.html
 // Divides by 100.0 instead of the original integer '\ 100', so the slider moves smoothly instead of in 100 K steps
@@ -246,7 +245,6 @@ vec3 kelvinToRgb_BeRo(const in float temperature) {
     return mix(clamp(vec3(m[0] / (vec3(clamp(temperature, 1000.0, 40000.0)) + m[1]) + m[2]), vec3(0.0), vec3(1.0)), vec3(1.0), smoothstep(1000.0, 0.0, temperature));
 }
 
-// [AI-GENERATED METHOD]
 // White balance gains from a blackbody color. temp is the Kelvin of the scene light (like Lightroom), so the image is
 // divided by that light's color: a low temp (orange light) is corrected towards blue, a high temp towards orange.
 // Dividing by the neutral temperature's color too keeps the neutral (as shot) at no change. The blackbody colors are sRGB
@@ -268,7 +266,6 @@ float neutralTemperature() {
     return asShotTemperature > 0.0 ? asShotTemperature : WB_NEUTRAL_KELVIN;
 }
 
-// [AI-GENERATED METHOD]
 vec4 applyTemperature_Helland(vec3 color, float temp, float tint) {
     float before = dot(color, rec709);
     float neutral = neutralTemperature();
@@ -278,7 +275,6 @@ vec4 applyTemperature_Helland(vec3 color, float temp, float tint) {
     return vec4(color, 1.0);
 }
 
-// [AI-GENERATED METHOD]
 vec4 applyTemperature_BeRo(vec3 color, float temp, float tint) {
     float before = dot(color, rec709);
     float neutral = neutralTemperature();
@@ -302,7 +298,7 @@ vec3 applyContrast(vec3 c) {
     return mix(lo, hi, step(C_PIVOT, x));
 }
 
-// [AI-GENERATED METHOD] (fix: one mechanism per slider, named strengths, no ratio blow up near black)
+// (fix: one mechanism per slider, named strengths, no ratio blow up near black)
 vec3 applyTones(vec3 c) {
     float b = blacks / 100.0;
     float s = shadows / 100.0;

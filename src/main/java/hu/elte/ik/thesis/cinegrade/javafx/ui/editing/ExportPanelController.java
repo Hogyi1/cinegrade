@@ -26,7 +26,6 @@ import javafx.stage.FileChooser;
 
 import java.nio.file.Path;
 
-// [AI-GENERATED]
 public class ExportPanelController implements PanelController {
 
     private final ExportManager exportManager;

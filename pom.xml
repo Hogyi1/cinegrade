@@ -180,7 +180,7 @@
             <scope>provided</scope>
         </dependency>
 
-        <!-- [AI-GENERATED] ImageIO plugins: CMYK/YCCK JPEGs and TIFFs, which the JDK readers reject or return null for -->
+        <!-- ImageIO plugins: CMYK/YCCK JPEGs and TIFFs, which the JDK readers reject or return null for -->
         <dependency>
             <groupId>com.twelvemonkeys.imageio</groupId>
             <artifactId>imageio-jpeg</artifactId>

@@ -199,8 +199,6 @@ public class ThumbnailService implements AutoCloseable {
         }
     }
 
-    // [AI-GENERATED METHOD]
-
     /**
      * Encodes rendered BGRA pixels to JPEG on the CPU pool, then stores them like {@link #put}.
      */

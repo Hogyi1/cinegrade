@@ -15,8 +15,6 @@ import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.IOException;
 
-// [AI-GENERATED JAVADOC]
-
 /**
  * Builds the JPEG thumbnails that are stored as BLOBs in the preview database.
  * <p>

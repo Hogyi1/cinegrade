@@ -36,7 +36,7 @@ public class AppInitService extends Service<AppInitResult> {
         return new Task<AppInitResult>() {
             @Override
             protected AppInitResult call() throws Exception {
-                int totalSteps = 10;
+                int totalSteps = 9;
                 stepCount.set(0);
 
                 updateMessage("Checking Java version...");
@@ -59,10 +59,10 @@ public class AppInitService extends Service<AppInitResult> {
                 updateMessage("Checking ExifTool...");
                 requirementChecker.checkExiftool();
                 updateProgress(stepCount.getAndIncrement(), totalSteps);
-
-                updateMessage("Checking FFmpeg...");
-                requirementChecker.checkFFmpeg();
-                updateProgress(stepCount.getAndIncrement(), totalSteps);
+//
+//                updateMessage("Checking FFmpeg...");
+//                requirementChecker.checkFFmpeg();
+//                updateProgress(stepCount.getAndIncrement(), totalSteps);
 
                 updateMessage("Checking available space...");
                 storageService.sufficientSpace(Path.of(AppConfig.INSTANCE.getRootDirectory()), AppConfig.INSTANCE.getRequiredSpace());

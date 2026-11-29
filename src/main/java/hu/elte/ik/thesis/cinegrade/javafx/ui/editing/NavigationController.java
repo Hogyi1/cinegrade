@@ -84,7 +84,6 @@ public class NavigationController {
     private Label pendingTab;
     private InputListener inputListener;
     private boolean contextMenuShowing = false;
-    // [AI-GENERATED]
     private static final String DEFAULT_AVATAR = "/images/default_avatar.png";
 
     private ContextMenu userMenu;
@@ -185,14 +184,13 @@ public class NavigationController {
             showAvatar();
             showSignedIn(userManager.isLoggedIn());
         });
-        // [AI-GENERATED] The listener only fires on a change, so set the starting state once by hand
+        // The listener only fires on a change, so set the starting state once by hand
         showSignedIn(userManager.isLoggedIn());
 
         Signin.setOnAction(e -> openSocials("/login"));
         Signup.setOnAction(e -> openSocials("/register"));
     }
 
-    // [AI-GENERATED METHOD]
     // The downloaded avatar, or the bundled default. The ImageView in the FXML fixes the size and the circle;
     // a non-square picture is cropped to its centre square so it isn't squeezed.
     private void showAvatar() {
@@ -317,7 +315,6 @@ public class NavigationController {
         switchTo(current == null ? panels[0] : panels[(current.ordinal() + 1) % panels.length]);
     }
 
-    // [AI-GENERATED METHOD]
     private void animateBubbleTo(Label targetTab, boolean animated) {
         if (targetTab == null || tabsContainer == null || navPillContainer == null) {
             logger.trace("Skipping animateBubbleTo: targetTab={}, tabsContainer={}, navPillContainer={}",
@@ -425,7 +422,6 @@ public class NavigationController {
         bubbleTransition.play();
     }
 
-    // [AI-GENERATED METHOD]
     private Label getTabForPanel(WorkspacePanel panel) {
         if (panel == null) {
             return importTab;
@@ -437,7 +433,6 @@ public class NavigationController {
         };
     }
 
-    // [AI-GENERATED METHOD]
     private void updateTabStyles(Label activeLabel) {
         logger.trace("Updating tab styles for active tab: {}", activeLabel != null ? activeLabel.getText() : "none");
         Label[] tabs = {importTab, developTab, exportTab};

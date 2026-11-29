@@ -1,4 +1,3 @@
-// [AI-GENERATED]
 package hu.elte.ik.thesis.cinegrade.app.managers.editing;
 
 import hu.elte.ik.thesis.cinegrade.domain.objects.EditState;

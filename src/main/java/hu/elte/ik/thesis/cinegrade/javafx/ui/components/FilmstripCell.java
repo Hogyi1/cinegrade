@@ -34,7 +34,6 @@ import java.io.IOException;
 import java.util.Objects;
 import java.util.function.BiConsumer;
 import java.util.function.Consumer;
-// [AI-GENERATED]
 
 /**
  * One photo of the filmstrip: a rounded card around the thumbnail, tinted by the color label, with clickable

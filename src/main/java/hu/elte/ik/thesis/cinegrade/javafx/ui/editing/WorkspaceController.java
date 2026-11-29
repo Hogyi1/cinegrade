@@ -69,7 +69,6 @@ public class WorkspaceController {
         navigationBarController.setWorkspaceMode(true, catalogScope.catalog().getCatalogName(), catalogScope.catalog().getLastPanel());
     }
 
-    // [AI-GENERATED METHOD]
     /**
      * Saves the panel on every switch (not on close), so a crash still reopens on the last tab.
      *

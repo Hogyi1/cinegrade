@@ -37,7 +37,6 @@ public class CatalogService {
      * Called on every open, so a moved project folder records where it lives now.
      * created_at is only written the first time.
      */
-    // [AI-GENERATED METHOD]
     public void setMetaData(Catalog catalog) {
         if (catalog == null) {
             return;
@@ -163,7 +162,6 @@ public class CatalogService {
         }
     }
 
-    // [AI-GENERATED METHOD]
     /**
      * The workspace panel that was open when this catalog was last used.
      * Empty if never stored, or if the stored name is no longer a WorkspacePanel value.

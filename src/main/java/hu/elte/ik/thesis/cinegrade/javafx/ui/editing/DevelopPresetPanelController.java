@@ -147,14 +147,14 @@ public class DevelopPresetPanelController {
         clearPopupRoot(presetContextMenu);
         clearPopupRoot(categoryContextMenu);
 
-        // [AI-GENERATED] Signed in, and a photo open: the post needs its before/after pair
+        // Signed in, and a photo open: the post needs its before/after pair
         var viewModel = editingManager.getViewModel();
         sharePresetItem.disableProperty().bind(Bindings.createBooleanBinding(
                 () -> userManager.currentUserProperty().get() == null
                         || viewModel.currentPhotoProperty().get() == null
                         || viewModel.currentEditStateProperty().get() == null,
                 userManager.currentUserProperty(), viewModel.currentPhotoProperty(), viewModel.currentEditStateProperty()));
-        // [AI-GENERATED] Exports in the background (progress toast); the upload form opens only once it's all written
+        // Exports in the background (progress toast); the upload form opens only once it's all written
         sharePresetItem.setOnAction(e -> shareManager.share(menuPreset,
                 viewModel.currentPhotoProperty().get(),
                 viewModel.currentEditStateProperty().get(),
@@ -164,7 +164,6 @@ public class DevelopPresetPanelController {
                 }));
     }
 
-    // [AI-GENERATED METHOD]
     /**
      * All panes again from the categories and the (searched) presets; a few dozen nodes, so no diffing.
      * While searching, a category without a match is left out.
@@ -209,7 +208,6 @@ public class DevelopPresetPanelController {
         presetGroupsContainer.getChildren().setAll(panes);
     }
 
-    // [AI-GENERATED METHOD]
     /**
      * A preset as a box with its name: click applies it, right click opens the menu, hovering shows the description.
      */
@@ -295,7 +293,6 @@ public class DevelopPresetPanelController {
         return dialog.showAndWait();
     }
 
-    // [AI-GENERATED METHOD]
     /**
      * A popup's scene root gets the app's {@code .root} background, which shows as square corners around the
      * rounded menu / tooltip. Making that root transparent removes them (no clip needed).

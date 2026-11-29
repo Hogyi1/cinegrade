@@ -1,4 +1,3 @@
-// [AI-GENERATED]
 package hu.elte.ik.thesis.cinegrade.javafx.ui.dialog;
 
 import hu.elte.ik.thesis.cinegrade.javafx.ui.animations.TransitionFactory;

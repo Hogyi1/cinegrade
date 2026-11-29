@@ -58,7 +58,6 @@ public class ShareManager {
         return draftProperty.get();
     }
 
-    // [AI-GENERATED METHOD]
     /**
      * Exports everything in the background; {@code onReady} runs on the FX thread once all of it is written.
      * Before = the photo with default settings, after = the defaults with only this preset applied, the same

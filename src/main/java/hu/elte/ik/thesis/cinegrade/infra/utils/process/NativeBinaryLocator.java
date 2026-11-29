@@ -1,4 +1,3 @@
-// [CONTAINS AI-GENERATED CODE: searchDirectory method]
 package hu.elte.ik.thesis.cinegrade.infra.utils.process;
 
 import hu.elte.ik.thesis.cinegrade.infra.config.AppConfig;
@@ -66,7 +65,6 @@ public class NativeBinaryLocator {
         return getBinaryPath(executable);
     }
 
-    // [AI-GENERATED METHOD]
     private static Optional<Path> searchDirectory(Path baseDir, String targetFileName) {
         if (baseDir == null || !Files.exists(baseDir) || !Files.isDirectory(baseDir)) {
             return Optional.empty();

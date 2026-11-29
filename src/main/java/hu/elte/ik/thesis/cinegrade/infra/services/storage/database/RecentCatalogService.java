@@ -75,7 +75,6 @@ public class RecentCatalogService {
         }
     }
 
-    // [AI-GENERATED METHOD]
     /**
      * Returns the recent entry of the given .cgproj file, adding it first if it was never opened.
      */

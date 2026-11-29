@@ -1,4 +1,3 @@
-// [AI-GENERATED]
 package hu.elte.ik.thesis.cinegrade.javafx.ui.components;
 
 import hu.elte.ik.thesis.cinegrade.app.managers.editing.EditingManager;

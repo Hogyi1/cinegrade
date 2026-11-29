@@ -5,8 +5,6 @@ import hu.elte.ik.thesis.cinegrade.engine.GradeParam;
 
 import java.util.Optional;
 
-// [AI-GENERATED]
-
 /**
  * Everything that turns measured colors into the temperature / tint of the sliders, using the same blackbody model as
  * {@code whiteBalanceGains} in fragment.frag.
